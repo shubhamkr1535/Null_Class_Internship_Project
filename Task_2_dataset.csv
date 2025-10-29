@@ -1,0 +1,31 @@
+Country,ISO_Code,App_Category,Installs
+United States,USA,Entertainment,55200000
+United States,USA,Productivity,48500000
+United States,USA,Tools,35000000
+United States,USA,Lifestyle,12800000
+United States,USA,Books & Reference,8100000
+India,IND,Tools,80500000
+India,IND,Entertainment,75000000
+India,IND,Productivity,45000000
+India,IND,Lifestyle,9500000
+India,IND,Books & Reference,5200000
+Brazil,BRA,Entertainment,30100000
+Brazil,BRA,Tools,22000000
+Brazil,BRA,Productivity,15000000
+Brazil,BRA,Lifestyle,5500000
+Brazil,BRA,Books & Reference,950000
+United Kingdom,GBR,Productivity,18900000
+United Kingdom,GBR,Entertainment,15200000
+United Kingdom,GBR,Tools,11000000
+United Kingdom,GBR,Lifestyle,4100000
+United Kingdom,GBR,Books & Reference,2900000
+Germany,DEU,Tools,14000000
+Germany,DEU,Productivity,12500000
+Germany,DEU,Entertainment,9800000
+Germany,DEU,Lifestyle,3200000
+Germany,DEU,Books & Reference,1100000
+Nigeria,NGA,Tools,5100000
+Nigeria,NGA,Productivity,3800000
+Nigeria,NGA,Entertainment,2500000
+Nigeria,NGA,Lifestyle,1200000
+Nigeria,NGA,Books & Reference,850000
